@@ -1,0 +1,38 @@
+{
+  "name": "nft-auction-market",
+  "version": "1.0.0",
+  "description": "Upgradeable NFT Auction Marketplace with Chainlink Price Feeds and Dynamic Fees",
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "upgrade:sepolia": "hardhat run scripts/upgrade.ts --network sepolia",
+    "ignition:local": "hardhat ignition deploy ignition/modules/AuctionLocal.ts --network hardhatMainnet"
+  },
+  "keywords": [
+    "solidity",
+    "hardhat",
+    "nft",
+    "auction",
+    "chainlink",
+    "uups",
+    "openzeppelin"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@chainlink/contracts": "^1.2.0",
+    "@openzeppelin/contracts": "5.1.0",
+    "@openzeppelin/contracts-upgradeable": "5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.11",
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
+    "@nomicfoundation/hardhat-viem": "3.1.1",
+    "@types/node": "^22.13.0",
+    "hardhat": "^3.25.0",
+    "typescript": "~5.8.2",
+    "viem": "^2.47.6"
+  }
+}

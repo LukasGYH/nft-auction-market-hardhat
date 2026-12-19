@@ -1,0 +1,11 @@
+node_modules
+cache
+artifacts
+coverage
+.env
+ignition/deployments
+deployments/*.json
+
+# Foundry course build output
+/foundry-out/
+/foundry-cache/
